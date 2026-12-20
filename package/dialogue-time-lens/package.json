@@ -1,0 +1,30 @@
+{
+  "name": "@lsby/lens-box-dialogue-time-lens",
+  "version": "0.0.1",
+  "description": "从双人对话的可见发言顺序中提取双方最近一次发言的时刻和距上一条的间隔",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "test-results.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "demo": "tsx demo/basic-demo.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
