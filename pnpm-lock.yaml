@@ -66,7 +66,31 @@ importers:
         specifier: ^3.24.2
         version: 3.25.76
 
+  package/belief-revision-lens:
+    dependencies:
+      zod:
+        specifier: ^3.24.2
+        version: 3.25.76
+
+  package/dialogue-echo-lens:
+    dependencies:
+      zod:
+        specifier: ^3.24.2
+        version: 3.25.76
+
+  package/dialogue-rhythm-lens:
+    dependencies:
+      zod:
+        specifier: ^3.24.2
+        version: 3.25.76
+
   package/dialogue-time-lens:
+    dependencies:
+      zod:
+        specifier: ^3.24.2
+        version: 3.25.76
+
+  package/evidence-support-lens:
     dependencies:
       zod:
         specifier: ^3.24.2
